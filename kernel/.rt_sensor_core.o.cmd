@@ -1,0 +1,3 @@
+savedcmd_/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.o := ld -m elf_x86_64 -z noexecstack --no-warn-rwx-segments   -r -o /mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.o @/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.mod  ; ./tools/objtool/objtool --hacks=jump_label --hacks=noinstr --hacks=skylake --ibt --retpoline --rethunk --sls --stackval --static-call --uaccess --prefix=16  --link  --module /mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.o
+
+/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.o: $(wildcard ./tools/objtool/objtool)

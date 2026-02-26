@@ -1,0 +1,1 @@
+savedcmd_/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.mod := printf '%s\n'   rt_sensor_main.o rt_sensor_queue.o rt_sensor_worker.o | awk '!x[$$0]++ { print("/mnt/c/HaaniProjects/rt_sensor_module/kernel/"$$0) }' > /mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.mod

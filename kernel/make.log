@@ -1,0 +1,20 @@
+make -C /lib/modules/6.6.87.2-microsoft-standard-WSL2/build M=/mnt/c/HaaniProjects/rt_sensor_module/kernel modules
+make[1]: Entering directory '/home/haani/WSL2-Linux-Kernel'
+  CC [M]  /mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_worker.o
+  LD [M]  /mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.o
+  MODPOST /mnt/c/HaaniProjects/rt_sensor_module/kernel/Module.symvers
+WARNING: modpost: "__wake_up" [/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.ko] undefined!
+WARNING: modpost: "__fentry__" [/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.ko] undefined!
+WARNING: modpost: "wake_up_process" [/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.ko] undefined!
+WARNING: modpost: "_printk" [/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.ko] undefined!
+WARNING: modpost: "schedule" [/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.ko] undefined!
+WARNING: modpost: "__stack_chk_fail" [/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.ko] undefined!
+WARNING: modpost: "_raw_spin_unlock_bh" [/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.ko] undefined!
+WARNING: modpost: "cdev_add" [/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.ko] undefined!
+WARNING: modpost: "init_wait_entry" [/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.ko] undefined!
+WARNING: modpost: "kstrtoint" [/mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.ko] undefined!
+WARNING: modpost: suppressed 41 unresolved symbol warnings because there were too many)
+  LD [M]  /mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.ko
+  BTF [M] /mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.ko
+Skipping BTF generation for /mnt/c/HaaniProjects/rt_sensor_module/kernel/rt_sensor_core.ko due to unavailability of vmlinux
+make[1]: Leaving directory '/home/haani/WSL2-Linux-Kernel'

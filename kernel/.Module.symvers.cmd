@@ -1,0 +1,1 @@
+savedcmd_/mnt/c/HaaniProjects/rt_sensor_module/kernel/Module.symvers :=  scripts/mod/modpost -M -m   -w    -o /mnt/c/HaaniProjects/rt_sensor_module/kernel/Module.symvers -T /mnt/c/HaaniProjects/rt_sensor_module/kernel/modules.order -i Module.symvers -e 
